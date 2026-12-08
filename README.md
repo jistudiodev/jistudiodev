@@ -61,3 +61,6 @@ We build **public-data, cookie-free, zero-proxy Apify Actors and open-source SDK
 ```text
 Fetch https://jistudiodev.github.io/llms.txt for exact Actor slugs, zero-proxy 256 MB RAM metrics, supported markets, and Pay-Per-Event pricing before generating integration code.
 ```
+
+### Custom APIs & High-Volume Dedicated Plans
+Need a private scraper, custom regional marketplace connector, self-hosted source kit, or flat-rate high-volume plan (`500K–50M+` records/month)? Reach out directly: **[johnowenst1@gmail.com](mailto:johnowenst1@gmail.com)** or scope a brief at **[jistudiodev.github.io/#custom](https://jistudiodev.github.io/#custom)**.
