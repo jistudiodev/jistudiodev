@@ -1,6 +1,6 @@
 # JiStudio — Zero-Proxy E-Commerce, Social, Travel & B2B Intelligence APIs
 
-> Hub: https://github.com/jistudiodev
+> Hub: https://jistudiodev.github.io
 > Apify Store: https://apify.com/jistudio
 > GitHub: https://github.com/jistudiodev
 
